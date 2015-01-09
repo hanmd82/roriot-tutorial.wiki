@@ -3,3 +3,5 @@
 - Configuring database server and testing server boot
 - Setting up GitHub repo and Heroku server
 - Navigating around Rails MVC
+
+back to [Home](home)
