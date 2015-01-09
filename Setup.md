@@ -3,5 +3,6 @@
 - Configuring database server and testing server boot
 - Setting up GitHub repo and Heroku server
 - Navigating around Rails MVC
+- Test-Driven Development (TDD) and Server Deployment
 
 back to [Home](home)
