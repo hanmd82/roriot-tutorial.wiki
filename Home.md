@@ -11,7 +11,7 @@ In contrast to other [backend-as-a-service offerings](http://www.programmableweb
 ***
 Contents
 - [Setup](Setup): Ruby, Rails MVC, and Bootstrap framework
-- Data **Models** and Associations
+- Data **[Models](Data Models)** and Associations
 - **Controllers:** Request Routing
 - **Views:** JSON Serializers
 - Advanced (optional)
