@@ -19,8 +19,3 @@
 * Nature of data (relational, sequential, geospatial, topological)
 * Data Variety using Single Table Inheritance
 * Graph Representation of Node Topology using self-associations
-
-
-***
-
-back to [Home](Home)
