@@ -2,11 +2,11 @@
 
 A Ruby on Rails tutorial for Internet-of-Things server applications.
 
-This intermediate-level tutorial targets developers developing IoT applications. We assume that distributed IoT sensor devices send data to a server back-end, possibly through a message queuing broker such as [Mosquitto MQTT](http://mosquitto.org/). The data is then persisted via HTTP requests to a REST data API, and subsequently retrieved for visualization and analysis.
+This tutorial describes a walkthrough of a simple Web application server for Internet-of-Things and/or Sensor Network applications, based on [Ruby on Rails](http://rubyonrails.org/) and hosted in the cloud. Specifically the RoR web application exposes a REST data API for the persistence and manipulation of data, as well as subsequent querying and retrieval for visualization and analysis.
 
-This tutorial describes a simple implementation of such a Web application server, using [Ruby on Rails](http://rubyonrails.org/) and hosted in the cloud, along with some development and deployment best practices. The ideal target audience would be programmers with some basic experience in developing MVC web applications.
+The target audience of this intermediate-level tutorial are software developers and engineers with some experience in developing MVC web applications. This tutorial also covers some best practices in software design, development and deployment.
 
-In contrast to other [backend-as-a-service offerings](http://www.programmableweb.com/news/50-backend-apis-cloudmine-mydigitalstructure-and-quickblox/2012/10/17) such as [FireBase](https://www.firebase.com/) (recommended), this tutorial provides fine-grained access to data models and application server design and configuration.
+**NOTE:** There are many other [backend-as-a-service offerings](http://www.programmableweb.com/news/50-backend-apis-cloudmine-mydigitalstructure-and-quickblox/2012/10/17) such as [FireBase](https://www.firebase.com/) (recommended), that can provide a server back-end service to persist and query data. For the software developer interested to learn how to develop such a data service from scratch, this tutorial serves as a technical guide through the design, development and deployment of a web application server from scratch using Ruby on Rails.
 
 ***
 ### Contents
