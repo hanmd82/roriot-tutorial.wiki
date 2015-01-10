@@ -1,9 +1,8 @@
 ## Data Models
-- Node
-- Sensor
-- Measurement
+- [Node](Data Models#Node)
+- [Sensor](Data Models#Sensor)
+- [Measurement](Data Models#Measurement)
 
-back to [Home](Home)
 ***
 
 ### Node
