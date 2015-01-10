@@ -24,7 +24,7 @@ A sensor is a module that takes measurements of physical phenomena - environment
 A sensor has the following attributes:
 
 ```
-- sampling_interval   # time between sensor measurements, measured in milliseconds
+- sensing_interval    # time between sensor measurements, measured in milliseconds
 - modality            # illuminance, temperature, humidity, gas_CO2, dust_PM10, pir_proximity
 - unit                # lux, degC, %, ppm, mmol
 - range_max           # upper limit of its measurement, e.g. 65000 lux for illuminance sensor
