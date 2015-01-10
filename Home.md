@@ -15,7 +15,6 @@ Pages
 - Data **[Models](Data Models)** and Associations
 - **Controllers:** Request Routing
 - **Views:** JSON Serializers
-- Advanced (optional)
+- Design Patterns
     - Single Table Inheritance
     - Self-Associations
-    - Background Jobs
