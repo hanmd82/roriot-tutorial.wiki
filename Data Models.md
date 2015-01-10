@@ -1,7 +1,7 @@
 ## Data Models
-- [Node](Data Models#Node)
-- [Sensor](Data Models#Sensor)
-- [Measurement](Data Models#Measurement)
+- [Node](Data%20Models#Node)
+- [Sensor](Data%20Models#Sensor)
+- [Measurement](Data%20Models#Measurement)
 
 ***
 
