@@ -1,5 +1,5 @@
 ## Data Models
-- [Node](Data%20Models#Node)
+- [Node](../wiki/Data%20Models#node)
 - [Sensor](Data%20Models#Sensor)
 - [Measurement](Data%20Models#Measurement)
 
