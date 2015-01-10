@@ -9,7 +9,8 @@ This tutorial describes a simple implementation of such a Web application server
 In contrast to other [backend-as-a-service offerings](http://www.programmableweb.com/news/50-backend-apis-cloudmine-mydigitalstructure-and-quickblox/2012/10/17) such as [FireBase](https://www.firebase.com/) (recommended), this tutorial provides fine-grained access to data models and application server design and configuration.
 
 ***
-Contents
+Pages
+- [Tutorial Agenda](Tutorial Agenda)
 - [Setup](Setup): Ruby, Rails MVC, and Bootstrap framework
 - Data **[Models](Data Models)** and Associations
 - **Controllers:** Request Routing
