@@ -1,6 +1,6 @@
 ### [Session 1] (Session 1) - Web App Basics
+* Life-cycle of a HTTP Web request - MVC architecture
 * Anatomy of a RoR web application
-* MVC architecture
 * Code Development and Deployment (GitHub + Heroku)
 * Test Driven Development (TDD)
 
