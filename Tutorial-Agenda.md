@@ -1,4 +1,4 @@
-### Session 1 - Web App Basics
+### [Session 1] (Session 1) - Web App Basics
 * Anatomy of a RoR web application
 * MVC architecture
 * Code Development and Deployment (GitHub + Heroku)
