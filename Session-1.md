@@ -10,7 +10,7 @@
 Ruby is designed to
 * maximise programmer happiness - dynamic typing, *intuitive* syntax, modular plug-ins (via Ruby *gems*), meta-programming, domain-specific languages
 * maximise code interoperability - it has roots in C++, Lisp and it incorporates both OOP and FP concepts and patterns
-* has dynamic features that let your code react gracefully to changes at runtime
+* support dynamic operation to let your code react gracefully to changes at runtime
 * encourage good coding practices - separation of concerns, refactoring, DRY principles
 
 ### Why Rails?
