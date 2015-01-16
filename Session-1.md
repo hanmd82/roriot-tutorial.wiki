@@ -27,3 +27,9 @@ Ruby is designed to
 * the `index` and `show` API endpoints and their implementation in *NodeController*
 * adding query parameters
 * in-browser API testing
+    * local: 
+        * run server: `$ rake db:migrate; rake db:seed; rails s`
+        * browser URL: `http://localhost:3000/api/v1/nodes`
+    * remote:
+        * run server: `heroku run:detached rake db:migrate db:seed -a $APP_NAME`
+        * browser URL: `https://$APP_NAME.herokuapp.com/api/v1/nodes`
