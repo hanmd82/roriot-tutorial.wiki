@@ -1,4 +1,4 @@
-## Agenda
+## Concepts to be learnt
 * Life-cycle of a HTTP Web request - MVC architecture
 * Anatomy of a RoR web application
 * Code Development and Deployment (GitHub + Heroku)
@@ -18,3 +18,12 @@ Ruby is designed to
 * test driven (forces test-first as a code development mentality, enables agile software development and collaboration in large and distributed teams)
 * *speed* - check out the famous [15-min intro](https://www.youtube.com/watch?v=Gzj723LkRJY), takes care of the code framework (pumbling) to go faster (develop features)
 * focuses on **software design**, not code regurgitation or blunt hammering
+
+
+***
+### Test-driving a single data model and API
+* the `Node` data model
+* model validations
+* the `index` and `show` API endpoints and their implementation in *NodeController*
+* adding query parameters
+* in-browser API testing
