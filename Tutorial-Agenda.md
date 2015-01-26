@@ -23,4 +23,4 @@
 * Populating node data using available data-sets - IDA wifi-access points manifest
     * geocoding, duplicate removal
     * geospatial graphing libraries
-* data ingestion via streams
+* Data ingestion via streams (MQTT)
