@@ -19,8 +19,16 @@
     * creating associated Data Models - measurements
     * Design Pattern: Single Table Inheritance - **STI**
 * Querying associated data by API - handling query params, pagination etc
-* Visualizing data using time-series graphing libraries - d3.js
-* Populating node data by running batch processing tasks
-    * data ingestion, geocoding and duplicate removal - using IDA wifi-access points manifest
-* Visualizing node locations using geospatial graphing libraries
-* Data ingestion via streams (MQTT)
+* Batch processing tasks (Ruby)
+    * populating node data using IDA wifi-access points manifest
+    * data ingestion, geocoding and duplicate removal
+* Data Visualization using Javascript libraries - d3.js
+    * Visualizing time-series data
+    * Visualizing node locations
+* Data stream ingestion using publish-subscribe message probers (MQTT)
+
+
+### Session 3 - Ruby & Rails refactoring
+* Composition vs Inheritance (mixins)
+* DRY-ing up code using Ruby **modules** - `extend` vs `include`
+* Fat models, thin controllers
