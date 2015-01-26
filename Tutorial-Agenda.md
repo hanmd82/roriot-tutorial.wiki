@@ -14,10 +14,14 @@
     * **C**ontrollers
         * Request Routing and Handling
 
-### Session 2 - Data Design Patterns using RoR
-* Nature of data (relational, sequential, geospatial, topological)
-* Modeling Domain Logic - Nodes, Sensors, Measurements
-    * Data Classes and Associations
-    * Managing database operations and data persistence
-* Data Variety using Single Table Inheritance
-* Graph Representation of Node Topology using self-associations
+### Session 2 - Data-driven Applications using RoR
+* Model Associations using Domain Logic - Nodes & Measurements
+* Design Pattern: Single Table Inheritance
+* Querying data by API
+* Visualizing data using views
+    * D3.JS (charts and locations)
+    * time-series graphing libraries
+* Populating node data using available data-sets - IDA wifi-access points manifest
+    * geocoding, duplicate removal
+    * geospatial graphing libraries
+* data ingestion via streams
