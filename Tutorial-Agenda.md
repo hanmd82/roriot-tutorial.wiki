@@ -13,7 +13,7 @@
     * **C**ontrollers
         * Request Routing and Handling
 
-### Session 2 - Data-driven Applications using RoR
+### [Session 2] (Session 2) - Data-driven Applications using RoR
 * Model Associations using Domain Logic - Nodes & Measurements
 * Design Pattern: Single Table Inheritance
 * Querying data by API
