@@ -5,9 +5,8 @@
 * Test Driven Development (TDD)
 * Test-driving a single data model and API
     * **M**odels
-        * Modeling Domain Logic - Nodes, Sensors, Measurements
-        * Data Classes and Associations
-        * Managing database operations and data persistence
+        * Modeling Domain Logic using Data Classes
+        * Managing database operations and data persistence (Object-Relational Mapping - *ORM*)
     * **V**iews
         * Exposing a REST API
         * Data Serialization using JSON
