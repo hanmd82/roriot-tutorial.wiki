@@ -19,7 +19,9 @@
     * creating associated Data Models - measurements
     * Design Pattern: Single Table Inheritance - **STI**
     * block data storage as serialized JSON
-* Querying associated data by API - handling query params, pagination etc
+* API Querying
+    * **GET** #index: handling query params, pagination etc
+    * **POST** #create: generating new data, strong params
 * Batch processing tasks (Ruby)
     * populating node data using IDA wifi-access points manifest
     * data ingestion, geocoding and duplicate removal
