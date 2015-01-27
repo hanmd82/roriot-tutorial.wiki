@@ -18,6 +18,7 @@
 * Model Associations using Domain Logic - Nodes & Measurements
     * creating associated Data Models - measurements
     * Design Pattern: Single Table Inheritance - **STI**
+    * block data storage as serialized JSON
 * Querying associated data by API - handling query params, pagination etc
 * Batch processing tasks (Ruby)
     * populating node data using IDA wifi-access points manifest
