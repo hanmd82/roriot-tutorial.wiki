@@ -23,13 +23,14 @@
 * Batch processing tasks (Ruby)
     * populating node data using IDA wifi-access points manifest
     * data ingestion, geocoding and duplicate removal
+
+### Session 3.1 - Additional 3rd-party tools
 * Data Visualization using Javascript libraries - d3.js
     * Visualizing time-series data
     * Visualizing node locations
-* Data stream ingestion using publish-subscribe message probers (MQTT)
+* Data stream ingestion using publish-subscribe message broker (MQTT)
 
-
-### Session 3 - Ruby & Rails refactoring
+### Session 3.2 - Ruby & Rails refactoring
 * Composition vs Inheritance (mixins)
 * DRY-ing up code using Ruby **modules** - `extend` vs `include`
 * Fat models, thin controllers
