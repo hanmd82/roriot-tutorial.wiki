@@ -33,6 +33,7 @@
 * Data stream ingestion using publish-subscribe message broker (MQTT)
 
 ### Session 3.2 - Ruby & Rails refactoring
+* Ruby Meta-programming
 * Composition vs Inheritance (mixins)
 * DRY-ing up code using Ruby **modules** - `extend` vs `include`
 * Fat models, thin controllers
