@@ -33,7 +33,7 @@
 * Data stream ingestion using publish-subscribe message broker (MQTT)
 
 ### Session 3.2 - Ruby & Rails refactoring
-* increase test readability with `shoulda-context`
+* Increase test code readability with `shoulda-context`
 * Ruby Meta-programming
 * Composition vs Inheritance (mixins)
 * DRY-ing up code using Ruby **modules** - `extend` vs `include`
